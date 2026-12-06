@@ -4787,7 +4787,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 77.47) (xy 172.72 85.09)
+			(xy 172.72 72.39) (xy 172.72 85.09)
 		)
 		(stroke
 			(width 0)
@@ -5875,8 +5875,8 @@
 		)
 		(uuid "0b5bfdf2-d3b2-44b8-bf8a-aa6aad1a6a04")
 	)
-	(label "SD_IN"
-		(at 172.72 77.47 270)
+	(label "RELAY_SD_IN"
+		(at 172.72 72.39 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6065,7 +6065,7 @@
 		)
 		(uuid "991bfa8c-2670-4c02-9055-126a6c73ddad")
 	)
-	(label "SD_IN"
+	(label "RELAY_SD_IN"
 		(at 26.67 142.24 0)
 		(effects
 			(font
@@ -8106,7 +8106,7 @@
 		(dnp no)
 		(uuid "59389857-890a-417a-a036-e1ea855d8cb5")
 		(property "Reference" "J8"
-			(at 208.788 92.456 90)
+			(at 217.424 88.138 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8116,7 +8116,7 @@
 			)
 		)
 		(property "Value" "BMS and IMD Indicator Lights"
-			(at 230.632 92.456 90)
+			(at 230.632 90.932 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10491,7 +10491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
+		(property "Datasheet" "https://www.comchiptech.com/upload/file/product/product/AQW-JTV05%20ATV02W-HF%20Series%20RevD.pdf"
 			(at 214.63 31.75 0)
 			(hide yes)
 			(show_name no)

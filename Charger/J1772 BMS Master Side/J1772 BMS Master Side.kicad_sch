@@ -2405,7 +2405,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "03563621-274e-403f-8d91-c95c1872d9e6")
-		(property "Reference" "R?"
+		(property "Reference" "R2"
 			(at 119.38 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2469,7 +2469,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "R?")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -2876,7 +2876,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3083c068-3820-4c78-9bb4-9e8893afb703")
-		(property "Reference" "R?"
+		(property "Reference" "R1"
 			(at 64.77 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2940,7 +2940,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "R?")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -3035,7 +3035,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b6a106b-5739-46fe-b53f-6bbb600c77bd")
-		(property "Reference" "D?"
+		(property "Reference" "D2"
 			(at 109.22 110.49 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3099,7 +3099,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "D?")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -3194,7 +3194,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "679418be-0642-431c-b20d-e8d7180efde8")
-		(property "Reference" "D?"
+		(property "Reference" "D1"
 			(at 37.592 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3258,7 +3258,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "D?")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -3343,7 +3343,8 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
-		(at 64.77 81.28 180)
+		(at 64.77 81.28 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3351,9 +3352,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7db9a000-c60d-417b-b9ca-701fc1e76652")
-		(property "Reference" "Q?"
+		(property "Reference" "Q1"
 			(at 58.42 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3376,7 +3376,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 59.69 79.375 0)
+			(at 59.69 83.185 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3389,7 +3389,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
-			(at 59.69 77.47 0)
+			(at 59.69 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3423,7 +3423,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "Q?")
+					(reference "Q1")
 					(unit 1)
 				)
 			)
@@ -3441,7 +3441,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8345eeae-caf8-4619-a0a1-29d46cace96f")
-		(property "Reference" "R?"
+		(property "Reference" "R6"
 			(at 139.7 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3505,7 +3505,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "R?")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -3523,7 +3523,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9df051ae-a889-42af-883a-9108d8d83e38")
-		(property "Reference" "C?"
+		(property "Reference" "C1"
 			(at 130.81 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3587,7 +3587,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "C?")
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -3605,7 +3605,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0e58453-3133-4938-bbfc-cbee2913055c")
-		(property "Reference" "R?"
+		(property "Reference" "R3"
 			(at 119.38 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3669,7 +3669,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "R?")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -3765,7 +3765,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5622ee2-2f73-4acb-aea5-d9e7ef8d37df")
-		(property "Reference" "C?"
+		(property "Reference" "C3"
 			(at 172.72 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3827,7 +3827,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "C?")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -3923,7 +3923,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ce79b5f7-e921-4c94-b2dc-e3c6ceda2d2a")
-		(property "Reference" "U?"
+		(property "Reference" "U1"
 			(at 149.86 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4137,7 +4137,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "U?")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -4155,7 +4155,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6a510df-1aa0-4db2-a420-c750ba040880")
-		(property "Reference" "C?"
+		(property "Reference" "C2"
 			(at 153.67 120.6499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4219,7 +4219,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "C?")
+					(reference "C2")
 					(unit 1)
 				)
 			)
@@ -4237,7 +4237,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e92e8c78-991b-4633-acd2-12ee9699d71e")
-		(property "Reference" "R?"
+		(property "Reference" "R4"
 			(at 139.7 101.5999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4301,7 +4301,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "R?")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -4319,7 +4319,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdcf3d44-54c7-4fe6-bcce-b66fcfdc6350")
-		(property "Reference" "R?"
+		(property "Reference" "R5"
 			(at 139.7 111.7599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4383,7 +4383,7 @@
 		(instances
 			(project "J1772 BMS Master Side"
 				(path "/9ac60718-3a09-4afc-ab8e-18388a69420b"
-					(reference "R?")
+					(reference "R5")
 					(unit 1)
 				)
 			)
