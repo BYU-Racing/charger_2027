@@ -4407,7 +4407,7 @@
 	)
 	(text "5A Automotive \nBlade Fuse\n"
 		(exclude_from_sim no)
-		(at 51.562 65.278 0)
+		(at 39.624 50.038 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4417,7 +4417,7 @@
 	)
 	(text "5A Automotive \nBlade Fuse\n"
 		(exclude_from_sim no)
-		(at 67.564 65.278 0)
+		(at 77.47 48.768 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4452,6 +4452,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "082d3364-b9fa-4680-826b-18d11134f05b")
+	)
+	(junction
+		(at 64.77 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "18cb54ea-b081-4c40-9a56-b388a79f8675")
 	)
 	(junction
 		(at 111.76 106.68)
@@ -4727,13 +4733,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 57.15) (xy 74.93 81.28)
+			(xy 64.77 82.55) (xy 64.77 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2645ade0-98ea-402b-925d-87c9ebba12ea")
+		(uuid "2560c922-c7a6-4823-a552-b6b912996d6b")
 	)
 	(wire
 		(pts
@@ -4804,6 +4810,16 @@
 			(type default)
 		)
 		(uuid "32f992a8-59f2-4a5a-ba06-d8e24fcccfb6")
+	)
+	(wire
+		(pts
+			(xy 214.63 78.74) (xy 220.98 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35443096-95f4-41cf-9baa-eac376e8c738")
 	)
 	(wire
 		(pts
@@ -5127,6 +5143,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 78.74) (xy 220.98 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "697b10d7-16ac-4d07-a167-32ff99d4e108")
+	)
+	(wire
+		(pts
 			(xy 67.31 83.82) (xy 67.31 85.09)
 		)
 		(stroke
@@ -5237,6 +5263,16 @@
 	)
 	(wire
 		(pts
+			(xy 64.77 63.5) (xy 64.77 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c2318c5-de79-4bee-b8ba-beeadbf05078")
+	)
+	(wire
+		(pts
 			(xy 45.72 172.72) (xy 41.91 172.72)
 		)
 		(stroke
@@ -5284,6 +5320,16 @@
 			(type default)
 		)
 		(uuid "8084edd8-e73e-4631-a984-cf16306f93b1")
+	)
+	(wire
+		(pts
+			(xy 64.77 82.55) (xy 74.93 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83bc291e-f6b3-4086-a6da-b3c4184f704f")
 	)
 	(wire
 		(pts
@@ -5367,16 +5413,6 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 81.28) (xy 64.77 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "93ddca7b-6a8d-4b02-acd5-57cdf35f0853")
-	)
-	(wire
-		(pts
 			(xy 139.7 86.36) (xy 148.59 86.36)
 		)
 		(stroke
@@ -5424,6 +5460,16 @@
 			(type default)
 		)
 		(uuid "9f97001f-2954-49f0-a776-1d389bebb487")
+	)
+	(wire
+		(pts
+			(xy 214.63 85.09) (xy 214.63 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a001f7b4-00dd-45ac-acda-4b8d159253ee")
 	)
 	(wire
 		(pts
@@ -5504,16 +5550,6 @@
 			(type default)
 		)
 		(uuid "b6ac73ab-1206-44e2-90a5-05c544e32d9b")
-	)
-	(wire
-		(pts
-			(xy 64.77 81.28) (xy 64.77 85.09)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b727626a-0a48-481b-ae7e-e6a2e7be1c6b")
 	)
 	(wire
 		(pts
@@ -5817,6 +5853,16 @@
 	)
 	(wire
 		(pts
+			(xy 74.93 57.15) (xy 74.93 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef568c6a-f013-43d7-a761-2e12e9f9c6e5")
+	)
+	(wire
+		(pts
 			(xy 119.38 81.28) (xy 115.57 81.28)
 		)
 		(stroke
@@ -5915,6 +5961,16 @@
 		)
 		(uuid "1a66536d-d51f-478f-8401-6bc8edb40a08")
 	)
+	(label "12V_Charger_Input"
+		(at 59.69 63.5 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1bdc7d61-0e76-447d-8646-dec55bb77a10")
+	)
 	(label "control_pilot_in"
 		(at 198.12 25.4 0)
 		(effects
@@ -5944,6 +6000,16 @@
 			(justify right bottom)
 		)
 		(uuid "432b832d-b417-4d98-9fed-5a07dc2842d6")
+	)
+	(label "12V_Battery_Input"
+		(at 64.77 63.5 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "468f4722-e052-446c-86f2-ebc1438ca126")
 	)
 	(label "IMD_SIG"
 		(at 163.83 186.69 180)
@@ -7124,6 +7190,84 @@
 			(project "Charger Junction PCB V1.01"
 				(path "/75f6fa4d-fba8-4d29-9299-863888d8bb95"
 					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 220.98 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2fa70b5b-5958-480e-9080-6035e78b7214")
+		(property "Reference" "#PWR015"
+			(at 220.98 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 220.98 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 220.98 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 220.98 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 220.98 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec58a3e6-3d1e-4132-bce1-484383fee42c")
+		)
+		(instances
+			(project "Charger Junction PCB V1.01"
+				(path "/75f6fa4d-fba8-4d29-9299-863888d8bb95"
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -10277,83 +10421,6 @@
 			(project "Charger Junction PCB V1.01"
 				(path "/75f6fa4d-fba8-4d29-9299-863888d8bb95"
 					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 214.63 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dd4f8ac9-5dae-4a97-ac61-45df9d4e2b56")
-		(property "Reference" "#PWR015"
-			(at 214.63 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V"
-			(at 218.694 83.312 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 214.63 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 214.63 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 214.63 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e2c95db-ce66-4a63-836a-84e4e9cf1123")
-		)
-		(instances
-			(project "Charger Junction PCB V1.01"
-				(path "/75f6fa4d-fba8-4d29-9299-863888d8bb95"
-					(reference "#PWR015")
 					(unit 1)
 				)
 			)
